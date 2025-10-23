@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu đa cấp với id và class</title>
+    <link rel="icon" href="img/icon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="title">
+            <h1>I am Lê Hoàng Việt</h1>
+            <h2>Học ID và Class và Menu đa cấp</h2>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="/trangchu" class="home">Trang chủ</a></li>
+                <li>
+                    <a href="/sanpham" class="sanpham">Sản phẩm</a>
+                    <ul class="menu-phu">
+                        <li>
+                            <a href="#">Điện thoại</a>
+                            <ul class="menu-phu-con">
+                                <li><a href="#">Vivo</a></li>
+                                <li><a href="#">Samsung</a></li>
+                                <li><a href="#">Iphone</a></li>
+                                <li><a href="#">Xiaomi</a></li>
+                                <li><a href="#">Redmi</a></li>
+                                <li><a href="#">Iphone</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Máy tính để bàn</a>
+                            <ul class="menu-phu-con">
+                                <li><a href="#">Build pc theo yêu cầu</a></li>
+                                <li><a href="#">PC gaming</a></li>
+                                <li><a href="#">PC văn phòng</a></li>
+                                <li><a href="#">PC server</a></li>
+                                <li><a href="#">PC xeon</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Laptop</a>
+                            <ul class="menu-phu-con">
+                                <li><a href="#">Dell</a></li>
+                                <li><a href="#">HP</a></li>
+                                <li><a href="#">Acer</a></li>
+                                <li><a href="#">Asus</a></li>
+                                <li><a href="#">Lenovo</a></li>
+                                <li><a href="#">Macbook</a></li>
+                                <li><a href="#">MSI</a></li>
+                                <li><a href="#">LG</a></li>
+                            </ul>
+                        </li>
+                        <li>
+                            <a href="#">Tivi</a>
+                            <ul class="menu-phu-con">
+                                <li><a href="#">Samsung</a></li>
+                                <li><a href="#">Sony</a></li>
+                                <li><a href="#">TCL</a></li>
+                                <li><a href="#">Toshiba</a></li>
+                                <li><a href="#">Xiaomi</a></li>
+                                <li><a href="#">Panasonic</a></li>
+
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+                <li><a href="/tintuc" class="tintuc">Tin tức</a></li>
+                <li><a href="/dk&cs" class="dkcs">Điều khoản & chính sách</a></li>
+                <li><a href="/lienhe" class="lienhe">Liên hệ</a></li>
+
+                
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main">
+        <div class="content">
+            <h2 class="main-content">Xu hướng công nghệ nhìn từ CES 2025</h2>
+            <img src="img/pc.png" alt="pc" class="image-pc">
+        </div>
+        <div class="sidebar">
+            <div class="full-info">
+                <p class="infomation"> <strong style="color: red;">CES 2025</strong> diễn ra từ ngày 7 đến 10/1 ở Las Vegas với sự góp mặt của hàng loạt công ty công nghệ lớn trên thế giới về phần mềm, phần cứng, giải pháp. Tại triển lãm điện tử tiêu dùng lớn nhất thế giới này, AI đang cho thấy sự chuyển mình từ một thuật ngữ thông dụng thành sản phẩm, thiết bị thực tế và cá nhân hóa nhiều hơn. Trí tuệ nhân tạo được ứng dụng và đem đến lợi ích cho TV, nhà thông minh, thay đổi cách tương tác với ôtô hay thiết bị đeo.</p>
+                <br>
+                <br>
+                <br>
+                <br>
+                <p class="tacgia">Theo: Hoài Anh</p>
+            </div>
+        </div>
+    </main>
+    
+    <footer id="footer">
+        <div id="wrapper-footer">
+            <div class="trai">
+                <img src="img/icon.png" alt="icon" class="my-logo-footer" width="87" height="85">
+                <h1 class="footer-title">HV Store</h1>
+                
+            </div>
+            
+            <div class="giua">
+                <p class="text">Cửa hàng chúng tôi cung cấp các sản phẩm điện tử và laptop chính hãng với hiệu năng vượt trội, giúp bạn làm việc và giải trí mượt mà, tiết kiệm thời gian và nâng cao hiệu quả công việc.</p>
+            </div>
+            <div class="phai">
+                <ul class="list-item-footer">
+                    <li><a href="/" id="trangchu" class="cacthe">Trang chủ</a></li>
+                    <li><a href="/sanpham" id="software" class="cacthe">Sản phẩm</a></li>
+                    <li><a href="/tintuc" id="faq" class="cacthe">Tin tức</a></li>
+                    <li><a href="/dk&cs" id="dkvacs" class="cacthe">Điều khoản & Chính sách</a></li>
+                    <li><a href="/lienhe" id="myinfo" class="cacthe">Liên hệ</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="copyright">2025 © Bản quyền bởi Lê Hoàng Việt! Cấm sao chép dưới mọi hình thức</p>
+    </footer>
+</body>
+</html>
